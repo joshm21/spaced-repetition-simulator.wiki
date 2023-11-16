@@ -1,24 +1,6 @@
 **Use this sheet to define the intervals between card reviews.**
 
-See instructions below and read about the different interval types.
-
-# How to Use the Intervals Sheet
-1. Load an example using the Simulator custom menu
-2. Adjust the example to your liking
-
-**How Intervals Are Calculated (see code in Card.gs)**  
-If correct: set the card's new streak using the value in column C. Then change the values of the coefficient and base by the values in columns D and G, but make sure they coefficient and base remain within the min and max values in columns E, F, H, and I. Calculate the new interval as current coefficient value * current base value ^ (current streak value - 1). Finally, make sure the calculated interval falls within the min and max in columns J and K.
-
-If incorrect: set the card's new streak using the value in column L. Then change the values of the coefficient and base by the values in columns M and P, but make sure they coefficient and base remain within the min and max values in columns N, O, Q, and R. Calculate the new interval as current coefficient value * current base value ^ (current streak value - 1). Finally, make sure the calculated interval falls within the min and max in columns S and T.
-
-**Explanation of Columns**
-* Streak: how many times in a row a card is marked correct
-* Accuracy: how often the card is marked correct
-* New Streak: the new streak for the card after reviewing
-* Coefficient: increment/decrement coefficient by change, but ensure still within min and max
-* Base: increment/decrement base by change, but ensure still within min and max
-* Min: the minimum interval
-* Max: the maximum interval
+Read about the different interval types and see instructions below.
 
 # Supported Interval Types
 * exponential intervals
@@ -37,5 +19,24 @@ The [Leitner system](https://en.wikipedia.org/wiki/Leitner_system) depends not o
 
 **Custom Intervals**  
 Use any combination of the above systems or create your own.
+
+# How to Use the Intervals Sheet
+1. Load an example using the Simulator custom menu
+2. Adjust the example to your liking
+
+**How Intervals Are Calculated (see code in Card.gs)**  
+If correct: set the card's new streak using the value in column C. Then change the values of the coefficient and base by the values in columns D and G, but make sure they coefficient and base remain within the min and max values in columns E, F, H, and I. Calculate the new interval as current coefficient value * current base value ^ (current streak value - 1). Finally, make sure the calculated interval falls within the min and max in columns J and K.
+
+If incorrect: set the card's new streak using the value in column L. Then change the values of the coefficient and base by the values in columns M and P, but make sure they coefficient and base remain within the min and max values in columns N, O, Q, and R. Calculate the new interval as current coefficient value * current base value ^ (current streak value - 1). Finally, make sure the calculated interval falls within the min and max in columns S and T.
+
+**Columns Explanations**
+* A - Streak: how many times in a row a card is marked correct
+* B - Accuracy: how often the card is marked correct
+* C, L - New Streak: the new streak for the card after reviewing
+* D-F, M-O - Coefficient: increment/decrement coefficient by change, but ensure still within min and max
+* G-I, P-R - Base: increment/decrement base by change, but ensure still within min and max
+* J, S - Min: the minimum interval
+* K, T - Max: the maximum interval
+
 
 
