@@ -18,6 +18,6 @@ After defining the intervals and sessions, run a simulation using the custom men
 * K - lists how many total cards in deck at end of session
 * L - lists how many cards were reviewed during session
 
-* O - lists how many cards had streak level 0 at end of session
-* O - lists how many cards had streak level 1 at end of session
+* M - lists how many cards had streak level 0 at end of session
+* N - lists how many cards had streak level 1 at end of session
 * and so on
