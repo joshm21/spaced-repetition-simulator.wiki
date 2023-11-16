@@ -6,7 +6,11 @@ See instructions below and read about the different review strategies.
 1. Load an example using the Simulator custom menu
 2. Adjust the example to your liking
 
-Each line in the sessions sheet represents one session where cards are reviewed. Column A defines the time (in hours) since the start of the simulation. New cards can be added to the review deck during any session using column B. Column C defines the maximum number of cards to review. Column D defines the strategy for which cards to review first.
+**Column Explanations**
+* A - the time (in hours) since the start of the simulation
+* B - # of new cards to add the the deck
+* C - maximum # of cards to review during session
+* D - comma separated string to define review strategy (see below)
 
 # Review Strategies
 If the number of cards due for review is greater than the maximum number of cards to review (column C), then it can be helpful to prioritize the order of these cards. To allow flexibility, the simulator allows cards due for review to be sorted by the following fields:
